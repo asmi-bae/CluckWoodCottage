@@ -13,4 +13,6 @@ An interactive HTML5 Canvas story animation featuring a mother hen and her five 
 - **Sound Toggle**: Optional synthesized chick chirps via Web Audio API.
 
 ## 🚀 Live Preview
-Open `index.html` in any modern web browser, or enable **GitHub Pages** on the `main` branch.
+- **🌐 Live Website (সবার জন্য):** https://asmi-bae.github.io/CluckWoodCottage/
+- **💻 Localhost Preview (তোমার কম্পিউটারের জন্য):** http://localhost:8765/chicken_animation.html
+- অথবা রিপোজিটরি ডাউনলোড করে সরাসরি `index.html` ফাইলটি যেকোনো ব্রাউজারে খুললেই অ্যানিমেশনটি চলবে।
